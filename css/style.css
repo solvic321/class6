@@ -76,7 +76,11 @@ header nav a {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 5rem;
+  flex-wrap: wrap-reverse;
+  
 }
+
 h1 {
   font-size: 3rem;
   line-height: 1.2;
@@ -99,9 +103,7 @@ h1 span {
 #hero a:hover {
   background-color: red;
 }
-#hero img {
-  border-radius: 20%;
-}
+
 
 .about-content {
   display: flex;
@@ -154,14 +156,14 @@ h1 span {
   justify-content: space-evenly;
   gap: 20px;
   flex-wrap: wrap;
+  align-items: center;
 }
 
 .project-card {
   background-color: white;
   border: 1px solid #e5e7eb;
   border-radius: 8px;
-  min-width: 300px;
-  max-width: 320px;
+  flex:1 0 280px;
   display: flex;
   flex-direction: column;
   overflow: hidden;

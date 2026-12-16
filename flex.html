@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>flex box behaviour</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: aliceblue;
+      }
+
+      .flex-box {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 20px;
+        background-color: white;
+
+        .box {
+          /* width: 60px; */
+          height: 60px;
+          background-color: aquamarine;
+          flex: 1 1 320px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header><h1>flex box behaviour</h1></header>
+    <main class="flex-box">
+      <div class="box">a</div>
+      <div class="box">b</div>
+      <div class="box">c</div>
+      <div class="box">d</div>
+      <div class="box">e</div>
+      <div class="box">f</div>
+      <div class="box">g</div>
+      <div class="box">h</div>
+      <div class="box">i</div>
+      <div class="box">j</div>
+    </main>
+    <footer>@copy 2026 class work</footer>
+  </body>
+</html>
