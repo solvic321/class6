@@ -179,6 +179,13 @@ h1 span {
   flex-direction: column;
   gap: 0.75rem;
 }
+
+#contact {
+  background-color: #f9fafb;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
 .social {
   display: flex;
   align-items: center;
@@ -189,41 +196,56 @@ h1 span {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 2rem;
+  padding: 0.5rem;
   border-radius: 50%;
   background-color: #e5e7eb;
   color: orangered;
   text-transform: uppercase;
   font-weight: 600;
 
-  background-color: #2563eb;
-  transform: scale(1);
   
+  transform: scale(1);
+
   /* Shorthand: property | duration | timing-function | delay */
-  transition: background-color 0.3s ease, transform 0.2s ease-out;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease-out;
+    img {
+      width: 40px;
+    }
 }
 .social a:hover {
   background-color: olivedrab;
   transform: translateY(-20px);
-
 }
-form#contact-form{
-    display: flex;
-    justify-content: center;
+form#contact-form {
+  max-width: 640px;
+  margin: 0 auto;
 
-}
-.form-group{
-display: grid;
-margin-bottom: 1.25rem;
+  label {
+    display: block;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+  }
 
-}
-.form-group input{
+  input,
+  textarea {
     width: 100%;
     padding: 0.75rem;
     border-radius: 5px;
     border: 1px solid #e5e7eb;
-    
+    margin: 0.25rem 0 1.25rem;
+  }
+  button {
+    width: 100%;
+    border:1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 0.75rem 1.25rem;
+    background-color: orangered;
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+
+  }
 }
-
-
-
